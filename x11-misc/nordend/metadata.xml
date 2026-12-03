@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>30941756+0rgl@users.noreply.github.com</email>
+		<name>0rgl</name>
+	</maintainer>
+	<upstream>
+		<remote-id type="github">0rgl/nordend-fm</remote-id>
+		<bugs-to>https://github.com/0rgl/nordend-fm/issues</bugs-to>
+		<changelog>https://github.com/0rgl/nordend-fm/blob/main/CHANGELOG.md</changelog>
+	</upstream>
+</pkgmetadata>
